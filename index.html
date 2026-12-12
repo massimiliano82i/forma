@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F3F2EE" />
+    <meta name="description" content="Disegna oggetti 3D prima di costruirli." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Forma" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAE30lEQVR4nO3dzW0UURBF4QIhb7zwgjSQCIEoWCFyIBQn4RVROATSQALJIG+8gYV50H7MjHu630/VrfMl4F4cle70jOQXP398/2WAiJezHwBoiaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAhhaAHefPx6+xHSOHV7AdQtwz57v7CzMyuLh9mPY48LnRHx65yCRvtcaE7WDMvuNZ9EHRDW3YyYbdF0A20+MB3d39B1A2woXdq+fbi7v6Cfb0TF3qjnq/hmCHbEfSZRr5PJuzzEfRKM78YYV+vx4ZewcO3fOzrdbjQJ3gIucYMOY2gD/AYco0ZchiToxIh5oIZ8j8u9B+RQq4xQ/5JH3TkkGvMkMRBK4W8lP1ap9zQqjEvZd3XqS50hpBr2S52iqAzhlzLsq/lJwcx/5NhhsheaEI+TnmGyAVNyOspzhCZoAl5G7VrLbGhiXk/lX0d+kITcnvRZ0jIoAm5r8gzJFTQhDxWxLDDbGhinifSvnZ/oQnZjwj72m3QhOyT9xnicnIQs39eZ4irC03I8XibIS6CJuTYPM2QqUETshYPYU/b0MSsa+a2Hn6hCTmHWdd6WNCEnNPosLsHTcgwGxd21w1NzKj13tddgv7y6R0x46ieX8p0mxw3r9+bmdmHb597/QkE1XN2dH9td/P6/d+4gdAbeomoc7u6fBjypmPoe2hmSD6y76GXCFvfrK+/p/58lH2tKeVvOZaIWsOonXyKi5+PmjFDIpsd8ZKboAvCjsNTyIWLyXEI+9o3jzGbOQ66IGpfPOzkU9xNjkOYIfN5jngpRNAFYY8XJeTC/eQ4hH09RrSYzYJd6BoXu4+IIRchL3SNa92G9w98a4S+0Etc6+2iR7wkcaGX2NfnUYrZTOhC17jYp6mFXMhd6BrX+imFnXyK7IVe4lrrXuSa/IVeyrqvs8RsluRC17Jc7EwhF6kudE31Wqvv5FNSXuglpWudNeKl1Bd6Kfq+JuZH6S90LdrFJuSnCPoI72ET8mFMjmd4myGZP/CtQdAreNnXhPw8JscZZs0QQl6PoDcYFTYhn4/JsUOvGcJO3o6gd2q9rwl5HyZHI3tnCCG3QdCNnRs2IbfF5OjkuRnCTu6DoDs6tq8JuR8mxwAl6qvL28lPoo8LDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSldgn57fWtvr/knkxiv64UmaozWfXJwrTHSsA1N2Bhh+IdCwkZP095yEDV6mPrajmuN1ly8hyZstOIi6IKwsZeroAuixlYugzbjWmMbt0EXhI1zuA+6IGqsESZoM641nhcq6IKwcUzIoAvCRi100AVRo5AI2oxrjUcyQReEnZtc0AVh5yQbdEHUucgHbca1ziRF0AVh60sVdEHUulIGbca1VpU26IKwtaQPuiBsDQRdIerYCPoArnVcBH0CYcdD0CsQdRwEvRLXOgaCPhNh+0bQGxG2TwS9E1H7QtANcK39IOiGCHs+gu6AsOch6I6IerzfRZmvfUwmmscAAAAASUVORK5CYII=" />
+    <title>Forma</title>
+    <script>
+      try {
+        var t = localStorage.getItem("forma.theme.v1");
+        if (t !== "light" && t !== "dark") {
+          t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = t;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", t === "dark" ? "#141413" : "#F3F2EE");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
